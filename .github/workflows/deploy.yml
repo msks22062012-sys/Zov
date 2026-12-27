@@ -24,7 +24,7 @@ jobs:
       - name: Unpack website
         run: |
           mkdir site
-          unzip -o car-website-fix.zip.
+          unzip -o car-website-fix.zip
 
       - name: Setup Node
         uses: actions/setup-node@v4
